@@ -369,6 +369,7 @@ class InventoryModule(BaseInventoryPlugin, Constructable):
         return valid
 
     def parse(self, inventory, loader, path, cache=True):
+        raise AnsibleError("This has intentionally been modified to fail.")
         if REQUESTS_IMPORT_ERROR:
             raise AnsibleError('`requests` must be installed to use this plugin') from REQUESTS_IMPORT_ERROR
 
