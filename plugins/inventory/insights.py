@@ -20,9 +20,9 @@ DOCUMENTATION = '''
     options:
       plugin:
         description: >
-          The name of this plugin, it should always be set to 'redhat.insights.insights' for this plugin to recognize it as its own.
+          The name of this plugin, it should always be set to 'jaudet.insights.insights' for this plugin to recognize it as its own.
         required: true
-        choices: ['redhat.insights.insights']
+        choices: ['jaudet.insights.insights']
       authentication:
         description: >
           The authentication method used for the Insights Inventory server.
@@ -121,7 +121,7 @@ DOCUMENTATION = '''
 
 EXAMPLES = '''
 # Set to use this plugin
-plugin: redhat.insights.insights
+plugin: jaudet.insights.insights
 
 # Authentication using username and password; either specify these keys,
 # or set the "INSIGHTS_USER" and "INSIGHTS_PASSWORD" environment variables
@@ -184,7 +184,7 @@ if not REQUESTS_IMPORT_ERROR:
 class InventoryModule(BaseInventoryPlugin, Constructable):
     ''' Host inventory parser for ansible using foreman as source. '''
 
-    NAME = 'redhat.insights.insights'
+    NAME = 'jaudet.insights.insights'
 
     def ensure_authentication_option(self, option):
         """
